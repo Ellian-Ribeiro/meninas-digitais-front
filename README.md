@@ -121,7 +121,7 @@ Você pode subir o banco PostgreSQL usando **PostgreSQL instalado localmente (Op
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/eemestre/meninas-digitais-front.git](https://github.com/eemestre/meninas-digitais-front.git)
+   git clone [https://github.com/Ellian-Ribeiro/meninas-digitais-front.git](https://github.com/Ellian-Ribeiro/meninas-digitais-front.git)
    cd meninas-digitais-front
    ```
 2. **Instale as dependências:**
