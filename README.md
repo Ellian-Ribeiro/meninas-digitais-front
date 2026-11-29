@@ -2,7 +2,8 @@
 
 Mini rede social desenvolvida para o projeto de extensão **Meninas Digitais – UTFPR Campus Cornélio Procópio** na disciplina **EC47G – Certificadora da Competência 3** (Engenharia de Computação).
 
-
+> **Vídeo Final de Instalação das Ferramentas e Execução do Sistema:**  
+> 🔗 https://youtu.be/IDhI-vYGHoA
 
 ---
 
