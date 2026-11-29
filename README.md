@@ -11,7 +11,7 @@ Mini rede social desenvolvida para o projeto de extensão **Meninas Digitais –
 
 - **Disciplina:** EC47G – Certificadora da Competência 3 (Turma C71 / C81) — UTFPR-CP
 - **Professor:** Alessandro Silveira Duarte
-- **Projeto de Extensão Parceiro:** Meninas Digitais – UTFPR-CP (Chancelado pela SBC)
+- **Projeto de Extensão Parceiro:** Meninas Digitais – UTFPR-CP
 - **Equipe Responsável:**
   - Ellian Maciel Moreira Ribeiro (RA: 2417693)
   - Vithoria Cabreira Monteiro de Souza (RA: 2410400)
